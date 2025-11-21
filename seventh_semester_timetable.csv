@@ -1,0 +1,44 @@
+Day,Subject,Start_Time,End_Time,Room,Teacher,Subject_Code
+Monday,Data Visualization,10:00,10:55,248,Mrs. Bharti Chamat,DV
+Monday,Parallel Computing,10:55,11:50,248,Mrs. Ketakee Ghawade,PC
+Monday,BREAK,11:50,12:00,248,,
+Monday,Cryptography & Network Security,12:00,12:55,248,Mr. Piyoosh Awathare,CNS
+Monday,LUNCH BREAK,13:00,14:00,248,,
+Monday,CNS Lab A (Room 264),14:00,14:55,264,Mr. Koustubh Sonar,CNS-LAB-A
+Monday,CNS Lab A (Room 264),15:00,15:55,264,Mr. Koustubh Sonar,CNS-LAB-A
+Monday,CNS Lab Tutorial,15:55,16:50,248,Dr. D.C. Katptal,CNSL
+Tuesday,Parallel Computing,10:00,10:55,248,Mrs. Ketakee Ghawade,PC
+Tuesday,Data Visualization,10:55,11:50,248,Mrs. Bharti Chamat,DV
+Tuesday,Power Plant Engineering,12:00,12:55,248,Mr. Piyoosh Awathare,OE-II
+Tuesday,LUNCH BREAK,13:00,14:00,248,,
+Tuesday,Project Work Phase-I,14:00,14:55,248,Mrs. Harshita Jain,PROJECT
+Tuesday,Project Work Phase-I,15:00,15:55,248,Mrs. Harshita Jain,PROJECT
+Tuesday,Project Work Phase-I,15:55,16:50,248,Mrs. Harshita Jain,PROJECT
+Wednesday,Data Visualization,10:00,10:55,248,Mrs. Bharti Chamat,DV
+Wednesday,Cryptography & Network Security,10:55,11:50,248,Mr. Piyoosh Awathare,CNS
+Wednesday,Power Plant Engineering,12:00,12:55,248,Mr. Piyoosh Awathare,OE-II
+Wednesday,LUNCH BREAK,13:00,14:00,248,,
+Wednesday,CNS Lab B (Room 266),14:00,14:55,266,Mr. Koustubh Sonar,CNS-LAB-B
+Wednesday,CNS Lab B (Room 266),15:00,15:55,266,Mr. Koustubh Sonar,CNS-LAB-B
+Wednesday,Forum Session,15:55,16:50,248,Dr. D.C. Katptal,FORUM
+Thursday,Free Period,10:00,10:55,248,,
+Thursday,Parallel Computing,10:55,11:50,248,Mrs. Ketakee Ghawade,PC
+Thursday,Power Plant Engineering,12:00,12:55,248,Mr. Piyoosh Awathare,OE-II
+Thursday,LUNCH BREAK,13:00,14:00,248,,
+Thursday,Cryptography & Network Security,14:00,14:55,248,Mr. Piyoosh Awathare,CNS
+Thursday,Research Methodology,15:00,15:55,248,Dr. D.C. Katptal,RM
+Thursday,Free Period,15:55,16:50,248,,
+Friday,Research Methodology,10:00,10:55,248,Dr. D.C. Katptal,RM
+Friday,Cryptography & Network Security,10:55,11:50,248,Mr. Piyoosh Awathare,CNS
+Friday,Free Period,12:00,12:55,248,,
+Friday,LUNCH BREAK,13:00,14:00,248,,
+Friday,Career Prospect and Planning,14:00,14:55,248,Mrs. Harshita Jain,CPP
+Friday,Project Work Phase-I,15:00,15:55,248,Mrs. Harshita Jain,PROJECT
+Friday,Project Work Phase-I,15:55,16:50,248,Mrs. Harshita Jain,PROJECT
+Saturday,Project Work Phase-I,10:00,10:55,248,Mrs. Harshita Jain,PROJECT
+Saturday,Project Work Phase-I,10:55,11:50,248,Mrs. Harshita Jain,PROJECT
+Saturday,Free Period,12:00,12:55,248,,
+Saturday,LUNCH BREAK,13:00,14:00,248,,
+Saturday,Free Period,14:00,14:55,248,,
+Saturday,Free Period,15:00,15:55,248,,
+Saturday,Free Period,15:55,16:50,248,

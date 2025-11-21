@@ -1,0 +1,36 @@
+{
+  "session_info": {
+    "subject": "Computer Science",
+    "class_type": "entry",
+    "timestamp": "20250909_203326",
+    "video_filename": "Computer Science_entry_20250909_203326.mp4",
+    "extraction_report": "extraction_report_Computer Science_entry_20250909_203326.json"
+  },
+  "recognition_stats": {
+    "total_faces": 27,
+    "recognized_faces": 16,
+    "unrecognized_faces": 11,
+    "unique_students": 1,
+    "high_confidence": 0,
+    "medium_confidence": 0,
+    "low_confidence": 27
+  },
+  "attendance_records": [
+    {
+      "student_id": "2",
+      "name": "Pragya Jha",
+      "roll": "2",
+      "branch": "Computer Science",
+      "subject": "Computer Science",
+      "class_type": "entry",
+      "timestamp": "20250909_203326",
+      "first_detection_time": 10.0,
+      "first_frame": 300,
+      "best_confidence": 26.038430556984153,
+      "detection_count": 16,
+      "status": "present",
+      "recognition_method": "face_recognition"
+    }
+  ],
+  "processing_time": "2025-09-12T08:31:00.480798"
+}

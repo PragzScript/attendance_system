@@ -1,0 +1,20 @@
+{
+  "session_info": {
+    "subject": "Computer Science",
+    "class_type": "entry",
+    "timestamp": "20250816_125442",
+    "video_filename": "Computer Science_entry_20250816_125442.mp4",
+    "extraction_report": "extraction_report_Computer Science_entry_20250816_125442.json"
+  },
+  "recognition_stats": {
+    "total_faces": 47,
+    "recognized_faces": 0,
+    "unrecognized_faces": 47,
+    "unique_students": 0,
+    "high_confidence": 0,
+    "medium_confidence": 0,
+    "low_confidence": 47
+  },
+  "attendance_records": [],
+  "processing_time": "2025-09-12T08:31:00.380758"
+}

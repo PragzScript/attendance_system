@@ -1,0 +1,17 @@
+Day,Subject,Start_Time,End_Time,Room,Teacher
+Monday,Physics,10:15,11:15,102,Prof. Johnson
+Monday,Computer Science,11:30,12:30,103,Ms. Davis
+Tuesday,English,09:00,10:00,104,Mr. Wilson
+Tuesday,Chemistry,10:15,11:15,105,Dr. Brown
+Tuesday,Mathematics,11:30,12:30,101,Dr. Smith
+Wednesday,Physics,09:00,10:00,102,Prof. Johnson
+Wednesday,Computer Science,10:15,11:15,103,Ms. Davis
+Wednesday,English,11:30,12:30,104,Mr. Wilson
+Thursday,Chemistry,09:00,10:00,105,Dr. Brown
+Thursday,Mathematics,10:15,11:15,101,Dr. Smith
+Thursday,Physics,11:30,12:30,102,Prof. Johnson
+Friday,Computer Science,09:00,10:00,103,Ms. Davis
+Friday,English,10:15,11:15,104,Mr. Wilson
+Friday,Chemistry,11:30,12:30,105,Dr. Brown
+Saturday,Mathematics,09:00,10:00,101,Dr. Smith
+Saturday,Computer Science,10:15,11:15,103,Ms. Davis
