@@ -1,0 +1,194 @@
+[33mcommit 9aaaf27484c6913cd9b39d3d03da0b848acd3fd9[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: pragzScript <pragyapragyajha@gmail.com>
+Date:   Fri Nov 21 22:48:50 2025 +0530
+
+    Initial commit
+
+[33mcommit 2b84506c4598ad799c99246cb0f770b215186e33[m[33m ([m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: 501f422 035a3eb
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Sat Feb 1 12:05:42 2025 +0530
+
+    Merge pull request #44 from AdityaManojA/master
+    
+    Code updated for 3.9.x python (3.6 is depriciated)
+
+[33mcommit 035a3eb62f360a1553689310f7d7bc002b7fcdc8[m
+Author: AdityaManojA <130238815+AdityaManojA@users.noreply.github.com>
+Date:   Sun Jan 19 18:30:36 2025 +0530
+
+    Here are the changes made
+    
+    Changes
+    attendance.py
+    show attendance .py
+    automated attendance .py
+    requirements .txt
+    readme file (3.9 updated)
+
+[33mcommit 501f4220a3864f8b6d0eb78ca74ff67044c5016d[m
+Merge: 94c222e 27897df
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Fri Dec 6 20:54:28 2024 +0530
+
+    Merge pull request #38 from ravisehrawat/master
+    
+    required changes to run the project
+
+[33mcommit 27897dfa42a17728e2c5586dbc5603a35a71f37a[m
+Author: ravisehrawat <ravisehrawat625@gmail.com>
+Date:   Thu Dec 5 13:36:53 2024 +0530
+
+    required changes to run the project
+    
+    ANTIALIAS was removed in Pillow 10.0.0 (after being deprecated through many previous versions). Now you need to use PIL.Image.LANCZOS or PIL.Image.Resampling.LANCZOS.
+    
+    (This is the exact same algorithm that ANTIALIAS referred to, you just can no longer access it through the name ANTIALIAS.)
+    
+    And requirements was not named correct.
+
+[33mcommit 94c222ee80b35f20bf00b23a748c85f89132bbe1[m
+Merge: 168869a 353a9e5
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Sat Aug 3 16:03:43 2024 +0530
+
+    Merge pull request #28 from ritvikmali/some_changes_to_make_setup_easy
+    
+    changing path for normal use now its clone and run just run the attedance.py
+
+[33mcommit 353a9e5f61d54e28337c7b7c69b91315fb9a817a[m
+Author: Ritvik Mali <ritvikmali2@gmail.com>
+Date:   Fri Apr 5 21:57:00 2024 +0530
+
+    changing path for normal use now its clone and run just run the attedance.py
+
+[33mcommit 168869ad37b02967c6cffe2d6105cdeb8ff4792f[m
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Fri Dec 9 08:57:26 2022 +0530
+
+    Delete note.txt
+
+[33mcommit dcd777863e5aa0fcd2b88366be3334ad8892f182[m
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Thu Dec 9 21:25:47 2021 +0530
+
+    Deleted screenshot
+
+[33mcommit cccffb74c2ec1067df93dc31b45fe0b9ccd6d90e[m
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Thu Dec 9 21:25:13 2021 +0530
+
+    Delete db_practice file
+
+[33mcommit e2b7c1d1bc68e8f5f9d799d1725475fd4e8931ec[m
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Thu Jul 30 00:58:38 2020 +0530
+
+    Delete webhook.txt
+
+[33mcommit 4689b1b43c577d49e6ea7f0b9c18f1d9b5af26c8[m
+Author: Rahul Patel <patelr4142@gmail.com>
+Date:   Thu Jul 30 00:51:06 2020 +0530
+
+    checking webhook
+
+[33mcommit 9587d20a6c5c5f44254ff6cbceca0182edbf0956[m
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Thu Jul 9 16:26:21 2020 +0530
+
+    update README.md
+    
+    add attendance image
+
+[33mcommit 3a486506bf030f5fe0f286f47768daded8a96cff[m
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Tue Jul 7 23:26:28 2020 +0530
+
+    Update README.md
+    
+    added additional information about project
+
+[33mcommit bfa385c05dcf2c9efd65c3b1167b91e999fad053[m
+Merge: ad30df1 769971a
+Author: Rahul Patel <patelr4142@gmail.com>
+Date:   Tue Jul 7 23:17:52 2020 +0530
+
+    Merge branch 'master' of https://github.com/Patelrahul4884/FBAS
+
+[33mcommit ad30df1031ec17184817422b8a49a9f0cf496c93[m
+Author: Rahul Patel <patelr4142@gmail.com>
+Date:   Tue Jul 7 23:17:44 2020 +0530
+
+    delete user data
+
+[33mcommit 769971a3657694a80b24a139ea61503d24259818[m
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Wed Jul 1 00:39:10 2020 +0530
+
+    Update README.md
+
+[33mcommit c9c6ee3f64c0f0a8a0b6b752ffc524ba6c6f9527[m
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Mon Jun 22 13:31:26 2020 +0530
+
+    Update README.md
+
+[33mcommit 895319aac4b7114ca3904a0b4b5bfb76fa5577b7[m
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Mon Jun 22 13:27:10 2020 +0530
+
+    Update README.md
+
+[33mcommit 47eb9c84844d2420e6eb0fda6a4fed2a995c466c[m
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Mon Jun 22 13:26:16 2020 +0530
+
+    Set theme jekyll-theme-midnight
+
+[33mcommit 1e2cd3983bf01c873a7ff379c82d12def5a370bd[m
+Author: Rahul Patel <patelr4142@gmail.com>
+Date:   Mon Jun 22 13:18:35 2020 +0530
+
+    project completed
+
+[33mcommit 7f20f071284f2f9d49f0dd1e3e59b299f1cd514b[m
+Author: Rahul Patel <patelr4142@gmail.com>
+Date:   Tue May 26 02:54:02 2020 +0530
+
+    Change in UI, change error to Text to speech.
+
+[33mcommit fdc898ecfae9249c94e65350fad687a3b81e37fb[m
+Author: Rahul Patel <patelr4142@gmail.com>
+Date:   Tue May 19 22:56:16 2020 +0530
+
+    seperate function in different file (Code refactoring)
+
+[33mcommit c2beac457ef01d95ec2de7071023e15921a0de76[m
+Author: Rahul Patel <patelr4142@gmail.com>
+Date:   Thu May 14 15:16:11 2020 +0530
+
+    'seperate folder for training image and attedance,add show attendance'
+
+[33mcommit 0005fc7f485f547b190a50c0b4d0988345e01f0d[m
+Author: Rahul Patel <patelr4142@gmail.com>
+Date:   Wed May 6 13:46:23 2020 +0530
+
+    chnage attendance P to 1
+
+[33mcommit 0b5656cbe51e483c171606a07225ca3c9042d68a[m
+Author: Rahul Patel <patelr4142@gmail.com>
+Date:   Wed Apr 15 15:49:44 2020 +0530
+
+    fixed minor mistake in attendacne.py file
+
+[33mcommit 05b885c92de9c7d2707200b6b9dad704d3690c07[m
+Author: Rahul Patel <patelr4142@gmail.com>
+Date:   Wed Apr 15 13:12:12 2020 +0530
+
+    Initial commit
+
+[33mcommit 6889d3d8acfcbaade2761db4998c9a87915ed39c[m
+Author: Rahul patel <Patelrahul4884@users.noreply.github.com>
+Date:   Wed Apr 15 18:36:17 2020 +0530
+
+    Initial commit
