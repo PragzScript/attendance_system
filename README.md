@@ -16,3 +16,15 @@
 - it will create `.csv` file for every subject you enter and seperate every `.csv` file accoriding the subject
 - You can view the attendance after clicking `View Attendance` button. It will show record in tabular format.
 
+## Screenshots of Project
+![Screenshot 0](screenshots/src_0.png)
+![Screenshot 1](screenshots/src_1.png)
+![Screenshot 2](screenshots/src_2.png)
+![Screenshot 3](screenshots/src_3.png)
+![Screenshot 4](screenshots/src_4.png)
+![Screenshot 5](screenshots/src_5.png)
+![Screenshot 6](screenshots/src_data.png)
+![Screenshot 7](screenshots/src_data2.png)
+![Screenshot 8](screenshots/src_timetable.png)
+![Screenshot 9](screenshots/src_timetable2.png)
+
